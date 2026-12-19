@@ -1,9 +1,9 @@
-# Written by reverentgeek/sitesquatch's release workflow (scripts/release-files.mjs) for 0.22.0.
+# Written by reverentgeek/sitesquatch's release workflow (scripts/release-files.mjs) for 0.23.0.
 class Ssqch < Formula
   desc "Fast, pluggable static site generator, configured with JavaScript"
   homepage "https://github.com/reverentgeek/sitesquatch"
-  url "https://registry.npmjs.org/ssqch/-/ssqch-0.22.0.tgz"
-  sha256 "85398c75ce9fa6eaf0f3f45948d15f739c7f59ddc4f9c1a7ea37ef262fc8c6b4"
+  url "https://registry.npmjs.org/ssqch/-/ssqch-0.23.0.tgz"
+  sha256 "be84adacd4b67cbe6c97453122f85116a723a835f0319940bdd07f8263ebb296"
   license "MIT"
 
   depends_on "node"
