@@ -1,9 +1,9 @@
-# Written by reverentgeek/sitesquatch's release workflow (scripts/release-files.mjs) for 0.25.1.
+# Written by reverentgeek/sitesquatch's release workflow (scripts/release-files.mjs) for 0.25.2.
 class Ssqch < Formula
   desc "Website builder that shows what each edit changed"
   homepage "https://github.com/reverentgeek/sitesquatch"
-  url "https://registry.npmjs.org/ssqch/-/ssqch-0.25.1.tgz"
-  sha256 "7fae2eca383c06843d783ee63601a9a6d900f48d5b653d9c1da395d1358181c8"
+  url "https://registry.npmjs.org/ssqch/-/ssqch-0.25.2.tgz"
+  sha256 "6097d63164c420f9883f59c65c9b1d3605740d9fd54a14886e593516f865c973"
   license "MIT"
 
   depends_on "node"
